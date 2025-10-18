@@ -1,0 +1,51 @@
+.franjamarilla {
+    background-color: #ffcc00;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 100px;
+      }
+
+.franjamarilla img {
+    width: 250px;  
+    height: auto;
+    object-fit: contain;
+}
+
+.franjazul {
+    background-color: #20086a;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 300px;
+      }
+
+.franjazul img {
+    width: 250px;  
+    height: auto;
+    object-fit: contain;
+}
+
+.franjaverde {
+    background-color: #269b0e;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    gap: 100px;
+      }
+
+.franjaverde img {
+    width: 250px;  
+    height: auto;
+    object-fit: contain;
+}
+
+.piepagina {
+    background-color: #e646ab;
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+}
